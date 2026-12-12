@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novelis, l'éditeur pour écrire vos histoires</title>
+<meta name="description" content="Novelis réunit vos chapitres, vos personnages, vos intrigues et vos tableaux de suivi dans un seul éditeur pour Windows. Vos textes restent des fichiers Markdown sur votre ordinateur.">
+<meta name="theme-color" content="#1c1c1a">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Novelis, l'éditeur pour écrire vos histoires">
+<meta property="og:description" content="Chapitres, personnages, intrigues et relations dans un seul éditeur pour Windows. Vos textes restent des fichiers Markdown sur votre ordinateur.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><symbol id="i-modele-mindmap" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.5"/><circle cx="4.5" cy="5.5" r="1.5"/><circle cx="19.5" cy="5.5" r="1.5"/><circle cx="4.5" cy="18.5" r="1.5"/><circle cx="19.5" cy="18.5" r="1.5"/><path d="M10 10.2 5.7 6.6M14 10.2l4.3-3.6M10 13.8l-4.3 3.6M14 13.8l4.3 3.6"/></symbol><symbol id="i-modele-gantt" viewBox="0 0 24 24"><rect x="3" y="4" width="9" height="3.5" rx="1"/><rect x="8" y="10.25" width="10" height="3.5" rx="1"/><rect x="13" y="16.5" width="8" height="3.5" rx="1"/></symbol><symbol id="i-modele-sequence" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="4" rx="1"/><rect x="14" y="3" width="7" height="4" rx="1"/><path d="M6.5 7v14"/><path d="M17.5 7v14"/><path d="M6.5 12h11"/><path d="m15 9.5 2.5 2.5-2.5 2.5"/><path d="M17.5 18h-11" stroke-dasharray="2 2"/></symbol><symbol id="i-modele-flux" viewBox="0 0 24 24"><rect x="8.5" y="3" width="7" height="4" rx="1"/><path d="M12 7v3"/><path d="m12 10 4 3-4 3-4-3z"/><path d="M12 16v2"/><rect x="8.5" y="18" width="7" height="3" rx="1"/></symbol><symbol id="i-graphique-radar" viewBox="0 0 24 24"><path d="M12 3l8.5 6.2-3.2 10H6.7l-3.2-10z"/><path d="M12 8l4.2 3.1-1.6 5H9.4l-1.6-5z"/></symbol><symbol id="i-graphique-camembert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v9h9"/><path d="M12 12l-6.4 6.4"/></symbol><symbol id="i-graphique-barres" viewBox="0 0 24 24"><rect x="4" y="12" width="4" height="8" rx=".5"/><rect x="10" y="4" width="4" height="16" rx=".5"/><rect x="16" y="9" width="4" height="11" rx=".5"/></symbol><symbol id="i-graphique-lignes" viewBox="0 0 24 24"><path d="M3 17l6-6 4 3 8-9"/><path d="M3 21h18"/></symbol><symbol id="i-reseau" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="18" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M10.9 7.2 6.1 15.8M13.1 7.2l4.8 8.6M7.5 18h9"/></symbol><symbol id="i-modele-chronologie" viewBox="0 0 24 24"><path d="M3 12h18"/><circle cx="6" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="18" cy="12" r="1.5"/><path d="M6 10.5V6M12 13.5V18M18 10.5V6"/></symbol><symbol id="i-kanban" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="M15 3v18"/></symbol><symbol id="i-personne" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol><symbol id="i-intrigue" viewBox="0 0 24 24"><circle cx="5" cy="19" r="2"/><circle cx="19" cy="5" r="2"/><path d="M7 19h4a3.5 3.5 0 0 0 0-7H9.5a3.5 3.5 0 0 1 0-7H17"/></symbol><symbol id="i-livre" viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></symbol><symbol id="i-fichier" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.7.7l3.6 3.6A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/></symbol><symbol id="i-historique" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3.5 2"/></symbol><symbol id="i-retroliens" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4l-1.1 1.1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.1-1.1"/></symbol><symbol id="i-relations" viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="2.5"/><circle cx="18.5" cy="5.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/><path d="M7.8 10.9 16.2 6.6"/><path d="M7.8 13.1 16.2 17.4"/></symbol><symbol id="i-livre-ouvert" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol><symbol id="i-plume" viewBox="0 0 24 24"><path d="M12.7 19a2 2 0 0 0 1.4-.6l6.2-6.2a6 6 0 0 0-8.5-8.5L5.6 9.9A2 2 0 0 0 5 11.3V18a1 1 0 0 0 1 1z"/><path d="M16 8 2 22"/><path d="M17.5 15H9"/></symbol></svg>
+
+<header class="cadre haut">
+  <a class="marque" href="#haut"><svg class="ic" aria-hidden="true"><use href="#i-plume"/></svg>Novelis</a>
+  <nav aria-label="Sections">
+    <a href="#pages">Les pages</a>
+    <a href="#fichiers">Vos fichiers</a>
+    <a href="#installer">Installer</a>
+    <a href="#aide">Aide</a>
+  </nav>
+</header>
+
+<main id="haut">
+<div class="cadre hero">
+  <div>
+    <h1>Votre histoire, ses personnages et ses intrigues, au même endroit.</h1>
+    <p class="chapo">Novelis est un éditeur pour écrire des récits. Chapitres, fiches de personnages, intrigues et tableaux de suivi sont reliés entre eux, et vos textes restent des fichiers Markdown sur votre ordinateur.</p>
+    <div class="actions">
+      <a class="bouton" href="https://github.com/agenttrool-alt/novelis-releases/releases/latest" data-telecharger><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>Télécharger pour Windows</a>
+      <p class="precision"><span data-details>Windows 10 ou 11, 64 bits</span><span>Sans compte, fonctionne hors ligne</span></p>
+    </div>
+  </div>
+
+  <figure class="fenetre" style="margin:0">
+    <div class="fenetre-corps">
+      <div class="editeur">
+        <h2>Le phare</h2>
+        <p><a class="lien actif" href="#pages">Mira</a> posa la lampe sur le rebord et compta les marches une dernière fois. Quarante-deux. <a class="lien" href="#pages">Varek</a> les avait toujours comptées à voix haute, comme si l'escalier pouvait mentir.</p>
+        <p>Elle pensa à <a class="lien" href="#pages">La dette</a>, à ce qu'il restait à dire avant l'aube<span class="curseur" aria-hidden="true"></span></p>
+      </div>
+      <div class="inspecteur">
+        <p class="insp-titre"><svg class="ic" aria-hidden="true"><use href="#i-personne"/></svg>Mira Valenko</p>
+        <dl class="props">
+          <dt>Rôle</dt><dd>Protagoniste</dd>
+          <dt>Espèce</dt><dd>Humaine</dd>
+          <dt>Naissance</dt><dd>3 novembre 1291</dd>
+          <dt>État</dt><dd><span class="pastille">En vie</span></dd>
+          <dt>Affiliation</dt><dd>Gardiens du phare</dd>
+        </dl>
+        <p class="insp-sous">Relations</p>
+        <svg class="reseau" viewBox="0 0 240 132" role="img" aria-label="Mira est reliée à Varek, à l'intrigue La dette et aux Gardiens du phare">
+          <line x1="120" y1="62" x2="42" y2="30" pathLength="1"/>
+          <line x1="120" y1="62" x2="206" y2="34" pathLength="1"/>
+          <line x1="120" y1="62" x2="64" y2="110" pathLength="1"/>
+          <line x1="120" y1="62" x2="188" y2="104" pathLength="1"/>
+          <circle class="noeud" cx="42" cy="30" r="7"/><text x="42" y="14">Varek</text>
+          <circle class="noeud" cx="206" cy="34" r="7"/><text x="206" y="18">La dette</text>
+          <circle class="noeud" cx="64" cy="110" r="7"/><text x="64" y="127">Gardiens</text>
+          <circle class="noeud" cx="188" cy="104" r="7"/><text x="188" y="122">Le phare</text>
+          <circle class="noeud centre" cx="120" cy="62" r="11"/><text x="120" y="88">Mira</text>
+        </svg>
+      </div>
+    </div>
+    <figcaption class="legende">Un extrait d'histoire d'exemple : les titres entre crochets deviennent des liens.</figcaption>
+  </figure>
+</div>
+
+<section id="pages">
+  <div class="cadre">
+    <div class="deux">
+      <div>
+        <h2 class="titre">Chaque page a la forme de ce qu'elle raconte.</h2>
+        <p class="intro">Un personnage n'a pas les mêmes champs qu'une scène. Novelis propose quatre types de pages, chacun avec ses propriétés, et garde les liens entre elles.</p>
+      </div>
+      <ul class="types">
+        <li>
+          <h3><svg class="ic" aria-hidden="true"><use href="#i-personne"/></svg>Personnage</h3>
+          <div>
+            <p>Apparence, caractère et passé, de la naissance à l'éventuel décès : tout pour apprendre à le connaître.</p>
+            <ul class="puces"><li>Rôle narratif</li><li>Espèce</li><li>Date de naissance</li><li>Date de décès</li><li>État</li><li>Âge</li><li>Portrait</li><li>Affiliation</li></ul>
+          </div>
+        </li>
+        <li>
+          <h3><svg class="ic" aria-hidden="true"><use href="#i-livre-ouvert"/></svg>Chapitre et scène</h3>
+          <div>
+            <p>Là où le récit s'écrit : un chapitre, une scène, un prologue, un épilogue ou tout autre passage.</p>
+            <ul class="puces"><li>Résumé</li><li>Ordre</li><li>Date narrative</li><li>Durée</li><li>Point de vue</li><li>Lieu principal</li><li>Intrigues</li></ul>
+          </div>
+        </li>
+        <li>
+          <h3><svg class="ic" aria-hidden="true"><use href="#i-intrigue"/></svg>Intrigue</h3>
+          <div>
+            <p>Le fil qui traverse le récit : son but, ses enjeux, ses rebondissements et son dénouement. Elle relie les scènes qui la font avancer.</p>
+            <ul class="puces"><li>Objectif narratif</li><li>Enjeu</li><li>Début narratif</li><li>Résolution</li></ul>
+          </div>
+        </li>
+        <li>
+          <h3><svg class="ic" aria-hidden="true"><use href="#i-kanban"/></svg>Tableau Kanban</h3>
+          <div>
+            <p>Des colonnes et des cartes pour suivre ce qui reste à écrire, à réviser ou à finir. Le fichier reste un Markdown lisible partout.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="voir">
+  <div class="cadre">
+    <div class="deux">
+      <div>
+        <h2 class="titre">Voyez l'histoire, pas seulement le texte.</h2>
+      </div>
+      <div>
+        <p class="intro" style="margin-top:0">Les pages se répondent : un titre entre crochets crée un lien, et chaque page montre ce qui pointe vers elle. Les relations entre personnages se lisent en réseau, et ce qui change au fil de l'histoire se suit dans le temps.</p>
+        <ul class="visuels">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-reseau"/></svg>Réseau de relations</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-retroliens"/></svg>Liens entrants</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-modele-mindmap"/></svg>Carte mentale</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-modele-flux"/></svg>Organigramme</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-modele-sequence"/></svg>Séquence</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-modele-gantt"/></svg>Planning de Gantt</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-graphique-barres"/></svg>Barres et courbes</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-graphique-camembert"/></svg>Camembert</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-graphique-radar"/></svg>Radar</li>
+        </ul>
+        <p style="margin:0;color:var(--mut);font:15px/1.55 var(--ui)">Diagrammes et graphiques s'ajoutent dans n'importe quelle page et s'éditent visuellement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="fichiers">
+  <div class="cadre">
+    <div class="deux">
+      <div>
+        <h2 class="titre">Vos textes restent à vous.</h2>
+        <p class="intro">Novelis ne garde rien en ligne. Tout est sur votre ordinateur, dans des fichiers que d'autres outils savent lire.</p>
+      </div>
+      <ul class="promesses">
+        <li><strong>Des fichiers Markdown</strong><span>Chaque page est un fichier <code>.md</code> dans <code>Documents\Novelis\histoires</code>. Vous pouvez les ouvrir, les copier ou les sauvegarder comme n'importe quel document.</span></li>
+        <li><strong>Des sauvegardes automatiques</strong><span>Novelis sauvegarde régulièrement votre histoire et conserve plusieurs versions. Une restauration crée toujours une nouvelle histoire : rien n'est écrasé.</span></li>
+        <li><strong>Aucun compte, aucune connexion</strong><span>Novelis fonctionne hors ligne. Internet ne sert qu'à vérifier les mises à jour, qui se téléchargent en arrière-plan.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="installer">
+  <div class="cadre">
+    <h2 class="titre">Installer Novelis en deux minutes.</h2>
+    <p class="intro">Aucun droit d'administrateur n'est nécessaire : Novelis s'installe pour votre session Windows.</p>
+    <ol class="etapes">
+      <li><strong>Téléchargez l'installateur.</strong><span><a href="https://github.com/agenttrool-alt/novelis-releases/releases/latest" data-telecharger>Télécharger Novelis pour Windows</a> <span data-details style="color:var(--mut)"></span></span></li>
+      <li><strong>Lancez-le.</strong><span>Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur <em>Informations complémentaires</em>, puis sur <em>Exécuter quand même</em>.</span></li>
+      <li><strong>Écrivez.</strong><span>Novelis s'ouvre à la fin de l'installation, avec un raccourci sur le bureau et dans le menu Démarrer. Les nouvelles versions s'installent d'elles-mêmes.</span></li>
+    </ol>
+    <p class="note">Pourquoi cet avertissement ? L'installateur n'est pas encore signé numériquement, et Windows se méfie de tout programme qu'il connaît peu. Vous pouvez comparer sa taille et son numéro de version avec ceux de la <a href="https://github.com/agenttrool-alt/novelis-releases/releases">page des versions</a>.</p>
+  </div>
+</section>
+
+<section id="aide">
+  <div class="cadre">
+    <h2 class="titre">Un souci à l'ouverture ?</h2>
+    <div class="faq">
+      <details>
+        <summary>Novelis s'ouvre sur un écran noir</summary>
+        <div>
+          <p>C'est presque toujours le pilote graphique. Novelis redémarre seul sans accélération graphique si la fenêtre ne s'affiche pas après 20 secondes. Sinon :</p>
+          <p>Ouvrez le menu <strong>Aide</strong>, choisissez <strong>Désactiver l'accélération graphique…</strong>, puis <strong>Redémarrer maintenant</strong>.</p>
+          <p>Si le menu ne répond pas, lancez <code>Novelis.exe --sans-gpu</code> depuis un terminal, dans le dossier d'installation (<code>%LOCALAPPDATA%\Programs\Novelis</code>).</p>
+        </div>
+      </details>
+      <details>
+        <summary>Où trouver le journal de Novelis ?</summary>
+        <div>
+          <p>Menu <strong>Aide</strong>, puis <strong>Ouvrir le dossier des journaux</strong>. Le fichier <code>novelis.log</code> indique la version de Windows, la carte graphique et les erreurs rencontrées. Joignez-le à votre message pour qu'on puisse vous aider.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Où sont mes histoires et mes sauvegardes ?</summary>
+        <div>
+          <p>Les histoires sont dans <code>Documents\Novelis\histoires</code>. Les réglages et les sauvegardes sont dans <code>%APPDATA%\Novelis\donnees</code>. La désinstallation conserve ces deux dossiers.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Comment signaler un problème ?</summary>
+        <div>
+          <p>Ouvrez un sujet sur la <a href="https://github.com/agenttrool-alt/novelis-releases/issues">page des problèmes</a> en décrivant ce que vous faisiez, ou joignez-y votre journal.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="cadre">
+    <span>Novelis <span data-version></span></span>
+    <span><a href="https://github.com/agenttrool-alt/novelis-releases/releases">Toutes les versions</a> · <a href="https://github.com/agenttrool-alt/novelis-releases/issues">Signaler un problème</a></span>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
